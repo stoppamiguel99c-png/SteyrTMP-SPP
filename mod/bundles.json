@@ -1,0 +1,114 @@
+{
+  "manifest": [
+    {
+      "key": "steyrtmp/steyrtmp_textures.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "steyrtmp/weapon_tmp_steyr_9x19_container.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "assets/content/weapons/additional_hands/client_assets.bundle",
+        "assets/content/weapons/weapon_root_anim_fix.bundle",
+        "cubemaps",
+        "shaders",
+        "steyrtmp/steyrtmp_textures.bundle"
+      ]
+    },
+    {
+      "key": "steyrtmp/reciever_tmp_steyr_upper_std.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "cubemaps",
+        "shaders",
+        "steyrtmp/steyrtmp_textures.bundle"
+      ]
+    },
+    {
+      "key": "steyrtmp/sight_rear_tmp_steyr_std.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "cubemaps",
+        "shaders",
+        "steyrtmp/steyrtmp_textures.bundle"
+      ]
+    },
+    {
+      "key": "steyrtmp/muzzle_spp_steyr_shroud.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "cubemaps",
+        "shaders",
+        "steyrtmp/steyrtmp_textures.bundle"
+      ]
+    },
+    {
+      "key": "steyrtmp/silencer_tmp_steyr_9x19.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "cubemaps",
+        "shaders",
+        "steyrtmp/steyrtmp_textures.bundle"
+      ]
+    },
+    {
+      "key": "steyrtmp/mount_tmp_steyr_top_rail.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "cubemaps",
+        "shaders",
+        "steyrtmp/steyrtmp_textures.bundle"
+      ]
+    },
+    {
+      "key": "steyrtmp/stock_tmp_steyr_detachable.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "cubemaps",
+        "shaders",
+        "steyrtmp/steyrtmp_textures.bundle"
+      ]
+    },
+    {
+      "key": "steyrtmp/mag_tmp_steyr_std_9x19_15.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "cubemaps",
+        "shaders",
+        "steyrtmp/steyrtmp_textures.bundle"
+      ]
+    },
+    {
+      "key": "steyrtmp/mag_tmp_steyr_std_9x19_30.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "cubemaps",
+        "shaders",
+        "steyrtmp/steyrtmp_textures.bundle"
+      ]
+    },
+    {
+      "key": "steyrtmp/weapon_spp_steyr_9x19_container.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "assets/content/weapons/additional_hands/client_assets.bundle",
+        "assets/content/weapons/weapon_root_anim_fix.bundle",
+        "cubemaps",
+        "shaders",
+        "steyrtmp/steyrtmp_textures.bundle"
+      ]
+    },
+    {
+      "key": "steyrtmp/reciever_spp_steyr_upper_std.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "cubemaps",
+        "shaders",
+        "steyrtmp/steyrtmp_textures.bundle"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1308 @@
+{
+  "6e69355d1c93258b604783d0": {
+    "itemTplToClone": "5e00903ae9dc277128008b87",
+    "parentId": "5447b5e04bdc2d62278b4567",
+    "handbookParentId": "5b5f796a86f774093f2ed3c0",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "steyrtmp/weapon_tmp_steyr_9x19_container.bundle",
+        "rcid": ""
+      },
+      "defMagType": "6ec83df31a0f687afad848c6",
+      "Foldable": false,
+      "FoldedSlot": "",
+      "Weight": 0.93,
+      "Width": 2,
+      "Height": 1,
+      "bFirerate": 900,
+      "weapFireType": [
+        "single",
+        "fullauto"
+      ],
+      "RecoilForceUp": 54,
+      "RecoilForceBack": 254,
+      "RecoilCamera": 0.03,
+      "RecoilAngle": 95,
+      "Ergonomics": 76,
+      "CenterOfImpact": 0.21,
+      "Velocity": 13,
+      "SightingRange": 100,
+      "bEffDist": 100,
+      "DurabilityBurnRatio": 1.15,
+      "HeatFactorGun": 1.1024,
+      "CoolFactorGun": 3.168,
+      "OperatingResource": 4500,
+      "Chambers": [
+        {
+          "_name": "patron_in_weapon",
+          "_id": "6e286536272bc9e84f6f584e",
+          "_parent": "6e69355d1c93258b604783d0",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5efb0da7a29a85116f6ea05f",
+                  "5c3df7d588a4501f290594e5",
+                  "58864a4f2459770fcc257101",
+                  "56d59d3ad2720bdb418b4577",
+                  "5c925fa22e221601da359b7b",
+                  "5a3c16fe86f77452b62de32a",
+                  "5efb0e16aeb21837e749c7ff",
+                  "5c0d56a986f774449d5de529",
+                  "64b7bbb74b75259c590fa897"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d4af244bdc2d962f8b4571"
+        }
+      ],
+      "Slots": [
+        {
+          "_name": "mod_reciever",
+          "_id": "6e64ada81374420dc0ecdf57",
+          "_parent": "6e69355d1c93258b604783d0",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6efa7eee84ba2371cb3992b2",
+                  "6e8c6cd0f4409bfd99a2f8de"
+                ]
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_charge",
+          "_id": "6e0065abaeace816ed6fb277",
+          "_parent": "6e69355d1c93258b604783d0",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5de922d4b11454561e39239f"
+                ]
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_foregrip",
+          "_id": "6e4f16df831e16fd32f0742b",
+          "_parent": "6e69355d1c93258b604783d0",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6e71e442e9a7fca36e60d0e4"
+                ]
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_muzzle",
+          "_id": "6edd3ab97ae707d8fa5182c4",
+          "_parent": "6e69355d1c93258b604783d0",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6e974bf078a6cd83d3ab67cc",
+                  "6e9d6e43022352c25ef7e08a"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_stock",
+          "_id": "6e27cb358e5792cb9fdc145f",
+          "_parent": "6e69355d1c93258b604783d0",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6e193e7c8c5009c98d753267"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_magazine",
+          "_id": "6eba1c095963fb6be883cd92",
+          "_parent": "6e69355d1c93258b604783d0",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6ec83df31a0f687afad848c6",
+                  "6ea60de075d982ec44fc6d8e",
+                  "5de8e8dafd6b4e6e2276dc32",
+                  "5de8ea8ffd6b4e6e2276dc35",
+                  "5de8eaadbbaf010b10528a6d",
+                  "5de8eac42a78646d96665d91"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "Steyr TMP 9x19 submachine gun",
+        "shortName": "Steyr TMP",
+        "description": "Austrian 9x19mm Tactical Machine Pistol designed by Steyr Mannlicher."
+      },
+      "es": {
+        "name": "Subfusil Steyr TMP 9x19",
+        "shortName": "Steyr TMP",
+        "description": "Pistola ametralladora táctica austriaca 9x19 mm diseñada por Steyr Mannlicher."
+      },
+      "es-mx": {
+        "name": "Subfusil Steyr TMP 9x19",
+        "shortName": "Steyr TMP",
+        "description": "Pistola ametralladora táctica austriaca 9x19 mm diseñada por Steyr Mannlicher."
+      },
+      "ru": {
+        "name": "Пистолет-пулемёт Steyr TMP 9x19",
+        "shortName": "Steyr TMP",
+        "description": "Австрийский пистолет-пулемёт 9x19 разработки Steyr Mannlicher."
+      }
+    },
+    "addtoInventorySlots": [
+      "FirstPrimaryWeapon",
+      "SecondPrimaryWeapon"
+    ],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "fleaPriceRoubles": 29000,
+    "handbookPriceRoubles": 13500,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 12
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 15
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 10
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 8
+      },
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 15
+      }
+    ],
+    "masteries": true,
+    "masterySections": [
+      {
+        "Name": "MP9",
+        "Templates": [
+          "6e69355d1c93258b604783d0"
+        ],
+        "Level2": 150,
+        "Level3": 175
+      }
+    ],
+    "addWeaponPreset": true,
+    "weaponPresets": [
+      {
+        "_id": "6eda5c65351d31af7b1b32f0",
+        "_type": "Preset",
+        "_changeWeaponName": false,
+        "_name": "Steyr TMP",
+        "_parent": "6ef46712b0ff300b24ac919d",
+        "_encyclopedia": "6e69355d1c93258b604783d0",
+        "_items": [
+          {
+            "_id": "6ef46712b0ff300b24ac919d",
+            "_tpl": "6e69355d1c93258b604783d0",
+            "upd": {
+              "Repairable": {
+                "Durability": 100,
+                "MaxDurability": 100
+              },
+              "FireMode": {
+                "FireMode": "single"
+              }
+            }
+          },
+          {
+            "_id": "6ed1df6aca67ff4cf881281e",
+            "_tpl": "6efa7eee84ba2371cb3992b2",
+            "parentId": "6ef46712b0ff300b24ac919d",
+            "slotId": "mod_reciever"
+          },
+          {
+            "_id": "6eda2f10c05f0aef52465653",
+            "_tpl": "6eef48aa92935b822f5b92b3",
+            "parentId": "6ed1df6aca67ff4cf881281e",
+            "slotId": "mod_sight_rear"
+          },
+          {
+            "_id": "6edf17adea6d005c83dead3c",
+            "_tpl": "5de922d4b11454561e39239f",
+            "parentId": "6ef46712b0ff300b24ac919d",
+            "slotId": "mod_charge"
+          },
+          {
+            "_id": "6e21aecf1836f242251dc86d",
+            "_tpl": "6e71e442e9a7fca36e60d0e4",
+            "parentId": "6ef46712b0ff300b24ac919d",
+            "slotId": "mod_foregrip"
+          },
+          {
+            "_id": "6eab6412bc3f9e64aa5c7db5",
+            "_tpl": "6ec83df31a0f687afad848c6",
+            "parentId": "6ef46712b0ff300b24ac919d",
+            "slotId": "mod_magazine"
+          }
+        ]
+      }
+    ]
+  },
+  "6efa7eee84ba2371cb3992b2": {
+    "itemTplToClone": "5de8e67c4a9f347bc92edbd7",
+    "parentId": "55818a304bdc2db5418b457d",
+    "handbookParentId": "5b5f764186f77447ec5d7714",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "steyrtmp/reciever_tmp_steyr_upper_std.bundle",
+        "rcid": ""
+      },
+      "ConflictingItems": [],
+      "Slots": [
+        {
+          "_name": "mod_sight_rear",
+          "_id": "6e20d20df7c597385193ef09",
+          "_parent": "6efa7eee84ba2371cb3992b2",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6eef48aa92935b822f5b92b3"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_mount",
+          "_id": "6e44ab0a165602788b4a900f",
+          "_parent": "6efa7eee84ba2371cb3992b2",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6ef8b1ca3e1360d9d2202411"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        }
+      ],
+      "Weight": 0.24,
+      "Ergonomics": 4,
+      "Recoil": 0
+    },
+    "locales": {
+      "en": {
+        "name": "Steyr TMP upper receiver",
+        "shortName": "TMP upper",
+        "description": "Smooth polymer upper receiver for Steyr TMP without integrated Picatinny rail."
+      },
+      "es": {
+        "name": "Cajón superior Steyr TMP",
+        "shortName": "Cajón TMP",
+        "description": "Cajón superior liso de polímero para Steyr TMP sin riel Picatinny integrado."
+      },
+      "es-mx": {
+        "name": "Cajón superior Steyr TMP",
+        "shortName": "Cajón TMP",
+        "description": "Cajón superior liso de polímero para Steyr TMP sin riel Picatinny integrado."
+      },
+      "ru": {
+        "name": "Верхний ресивер Steyr TMP",
+        "shortName": "Ресивер TMP",
+        "description": "Гладкий полимерный верхний ресивер Steyr TMP без планки Пикатинни."
+      }
+    },
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoStaticLootContainers": false,
+    "staticLootContainers": [],
+    "fleaPriceRoubles": 5000,
+    "handbookPriceRoubles": 4000,
+    "addtoTraders": false
+  },
+  "6eef48aa92935b822f5b92b3": {
+    "itemTplToClone": "5de8fb539f98ac2bc659513a",
+    "parentId": "55818ac54bdc2d5b648b456e",
+    "handbookParentId": "5b5f746686f77447ec5d7708",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "steyrtmp/sight_rear_tmp_steyr_std.bundle",
+        "rcid": ""
+      },
+      "ConflictingItems": [],
+      "Slots": [],
+      "Weight": 0.01,
+      "Ergonomics": 0,
+      "SightingRange": 100
+    },
+    "locales": {
+      "en": {
+        "name": "Steyr TMP rear sight",
+        "shortName": "TMP RS",
+        "description": "Low-profile square-notch rear sight for Steyr TMP (100 m)."
+      },
+      "es": {
+        "name": "Alza trasera Steyr TMP",
+        "shortName": "Alza TMP",
+        "description": "Alza baja de muesca cuadrada de serie para Steyr TMP (100 m)."
+      },
+      "es-mx": {
+        "name": "Alza trasera Steyr TMP",
+        "shortName": "Alza TMP",
+        "description": "Alza baja de muesca cuadrada de serie para Steyr TMP (100 m)."
+      },
+      "ru": {
+        "name": "Целик Steyr TMP",
+        "shortName": "Целик TMP",
+        "description": "Штатный низкопрофильный целик Steyr TMP (100 м)."
+      }
+    },
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoStaticLootContainers": false,
+    "staticLootContainers": [],
+    "fleaPriceRoubles": 1200,
+    "handbookPriceRoubles": 960,
+    "addtoTraders": false
+  },
+  "6e71e442e9a7fca36e60d0e4": {
+    "itemTplToClone": "5de8fbad2fbe23140d3ee9c4",
+    "parentId": "55818af64bdc2d5b648b4570",
+    "handbookParentId": "5b5f71de86f774093f2ecf13",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "assets/content/items/mods/foregrips/foregrip_mp9_bt_mp9_std.bundle",
+        "rcid": ""
+      },
+      "ConflictingItems": [],
+      "Slots": [],
+      "Weight": 0.1,
+      "Ergonomics": 6,
+      "Recoil": 0
+    },
+    "locales": {
+      "en": {
+        "name": "Steyr TMP integrated vertical foregrip",
+        "shortName": "TMP grip",
+        "description": "Integrated polymer vertical foregrip of the Steyr TMP."
+      },
+      "es": {
+        "name": "Empuñadura vertical Steyr TMP",
+        "shortName": "Grip TMP",
+        "description": "Empuñadura vertical delantera de polímero de la Steyr TMP."
+      },
+      "es-mx": {
+        "name": "Empuñadura vertical Steyr TMP",
+        "shortName": "Grip TMP",
+        "description": "Empuñadura vertical delantera de polímero de la Steyr TMP."
+      },
+      "ru": {
+        "name": "Передняя рукоятка Steyr TMP",
+        "shortName": "Рукоятка TMP",
+        "description": "Штатная передняя вертикальная рукоятка Steyr TMP."
+      }
+    },
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoStaticLootContainers": false,
+    "staticLootContainers": [],
+    "fleaPriceRoubles": 2600,
+    "handbookPriceRoubles": 2080,
+    "addtoTraders": false
+  },
+  "6e974bf078a6cd83d3ab67cc": {
+    "itemTplToClone": "6699370c57df3e2b4e0a0dab",
+    "parentId": "550aa4bf4bdc2dd6348b456b",
+    "handbookParentId": "5b5f724c86f774093f2ecf15",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "steyrtmp/muzzle_spp_steyr_shroud.bundle",
+        "rcid": ""
+      },
+      "ConflictingItems": [],
+      "Slots": [],
+      "Weight": 0.085,
+      "Recoil": -1,
+      "Ergonomics": -1,
+      "Loudness": 0,
+      "Velocity": 0,
+      "ExtraSizeLeft": 0
+    },
+    "locales": {
+      "en": {
+        "name": "Steyr SPP 9x19 barrel shroud",
+        "shortName": "SPP shroud",
+        "description": "Extended smooth blued-steel barrel shroud designed for the Steyr SPP, threading onto the Steyr TMP/SPP muzzle collar."
+      },
+      "es": {
+        "name": "Camisa larga de cañón Steyr SPP 9x19",
+        "shortName": "Camisa SPP",
+        "description": "Camisa cilíndrica larga de acero pavonado diseñada para la Steyr SPP, roscable sobre el collar de boca de la Steyr TMP/SPP."
+      },
+      "es-mx": {
+        "name": "Camisa larga de cañón Steyr SPP 9x19",
+        "shortName": "Camisa SPP",
+        "description": "Camisa cilíndrica larga de acero pavonado diseñada para la Steyr SPP, roscable sobre el collar de boca de la Steyr TMP/SPP."
+      },
+      "ru": {
+        "name": "Кожух ствола Steyr SPP 9x19",
+        "shortName": "Кожух SPP",
+        "description": "Удлинённый гладкий стальной кожух ствола для Steyr SPP, накручивающийся на дульную резьбу Steyr TMP/SPP."
+      }
+    },
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 14
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 16
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 12
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 8
+      }
+    ],
+    "fleaPriceRoubles": 4200,
+    "handbookPriceRoubles": 3360,
+    "addtoTraders": false
+  },
+  "6e9d6e43022352c25ef7e08a": {
+    "itemTplToClone": "5de8f2d5b74cd90030650c72",
+    "parentId": "550aa4cd4bdc2dd8348b456c",
+    "handbookParentId": "5b5f731a86f774093e6cb4f9",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "steyrtmp/silencer_tmp_steyr_9x19.bundle",
+        "rcid": ""
+      },
+      "ConflictingItems": [],
+      "Slots": [],
+      "Weight": 0.485,
+      "Recoil": -8,
+      "Ergonomics": -18,
+      "Loudness": -26,
+      "Velocity": 0.8,
+      "ExtraSizeLeft": 2
+    },
+    "locales": {
+      "en": {
+        "name": "Steyr Mannlicher TMP 9x19 sound suppressor",
+        "shortName": "TMP supp.",
+        "description": "Original 270 mm direct-thread sound suppressor manufactured by Steyr Mannlicher for the Steyr TMP 9x19mm."
+      },
+      "es": {
+        "name": "Silenciador Steyr Mannlicher TMP 9x19",
+        "shortName": "Silenc. TMP",
+        "description": "Silenciador original de 270 mm de rosca directa fabricado por Steyr Mannlicher para la Steyr TMP 9x19 mm."
+      },
+      "es-mx": {
+        "name": "Silenciador Steyr Mannlicher TMP 9x19",
+        "shortName": "Silenc. TMP",
+        "description": "Silenciador original de 270 mm de rosca directa fabricado por Steyr Mannlicher para la Steyr TMP 9x19 mm."
+      },
+      "ru": {
+        "name": "Глушитель Steyr Mannlicher TMP 9x19",
+        "shortName": "Глуш. TMP",
+        "description": "Штатный 270-мм глушитель прямой резьбы производства Steyr Mannlicher для Steyr TMP 9x19."
+      }
+    },
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 8
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 10
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 8
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 6
+      }
+    ],
+    "fleaPriceRoubles": 32000,
+    "handbookPriceRoubles": 25600,
+    "addtoTraders": false
+  },
+  "6ef8b1ca3e1360d9d2202411": {
+    "itemTplToClone": "5a966ec8a2750c00171b3f36",
+    "parentId": "55818b224bdc2dde698b456f",
+    "handbookParentId": "5b5f755f86f77447ec5d770e",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "steyrtmp/mount_tmp_steyr_top_rail.bundle",
+        "rcid": ""
+      },
+      "ConflictingItems": [],
+      "Slots": [
+        {
+          "_name": "mod_scope",
+          "_id": "6ec587b2fb1634170bc29599",
+          "_parent": "6ef8b1ca3e1360d9d2202411",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "57ac965c24597706be5f975c",
+                  "57aca93d2459771f2c7e26db",
+                  "544a3f024bdc2d1d388b4568",
+                  "544a3a774bdc2d3a388b4567",
+                  "5d2dc3e548f035404a1a4798",
+                  "57adff4f24597737f373b6e6",
+                  "5c0517910db83400232ffee5",
+                  "591c4efa86f7741030027726",
+                  "570fd79bd2720bc7458b4583",
+                  "570fd6c2d2720bc6458b457f",
+                  "558022b54bdc2dac148b458d",
+                  "5c07dd120db834001c39092d",
+                  "5c0a2cec0db834001b7ce47d",
+                  "58491f3324597764bc48fa02",
+                  "584924ec24597768f12ae244",
+                  "5b30b0dc5acfc400153b7124",
+                  "6165ac8c290d254f5e6b2f6c",
+                  "60a23797a37c940de7062d02",
+                  "5d2da1e948f035477b1ce2ba",
+                  "5c0505e00db834001b735073",
+                  "609a63b6e2ff132951242d09",
+                  "584984812459776a704a82a6",
+                  "59f9d81586f7744c7506ee62",
+                  "570fd721d2720bc5458b4596",
+                  "57ae0171245977343c27bfcf",
+                  "5dfe6104585a0c3e995c7b82",
+                  "5d1b5e94d7ad1a2b865a96b0",
+                  "609bab8b455afd752b2e6138",
+                  "58d39d3d86f77445bb794ae7",
+                  "616554fe50224f204c1da2aa",
+                  "5c7d55f52e221644f31bff6a",
+                  "616584766ef05c2ce828ef57",
+                  "5b3b6dc75acfc47a8773fb1e",
+                  "615d8d878004cc50514c3233",
+                  "5b2389515acfc4771e1be0c0",
+                  "577d128124597739d65d0e56",
+                  "618b9643526131765025ab35",
+                  "618bab21526131765025ab3f",
+                  "5c86592b2e2216000e69e77c",
+                  "5a37ca54c4a282000d72296a",
+                  "5d0a29fed7ad1a002769ad08",
+                  "5c064c400db834001d23f468",
+                  "58d2664f86f7747fec5834f6",
+                  "57c69dd424597774c03b7bbc",
+                  "5b3b99265acfc4704b4a1afb",
+                  "5aa66a9be5b5b0214e506e89",
+                  "5aa66c72e5b5b00016327c93",
+                  "5c1cdd302e221602b3137250",
+                  "61714b2467085e45ef140b2c",
+                  "6171407e50224f204c1da3c5",
+                  "61713cc4d8e3106d9806c109",
+                  "5b31163c5acfc400153b71cb",
+                  "5a33b652c4a28232996e407c",
+                  "5a33b2c9c4a282000c5a9511",
+                  "59db7eed86f77461f8380365",
+                  "5a1ead28fcdbcb001912fa9f",
+                  "5dff77c759400025ea5150cf",
+                  "626bb8532c923541184624b4",
+                  "62811f461d5df4475f46a332",
+                  "63fc449f5bd61c6cf3784a88",
+                  "6477772ea8a38bb2050ed4db",
+                  "6478641c19d732620e045e17",
+                  "64785e7c19d732620e045e15",
+                  "65392f611406374f82152ba5",
+                  "653931da5db71d30ab1d6296",
+                  "655f13e0a246670fb0373245",
+                  "6567e751a715f85433025998",
+                  "67641a851b2899700609901a",
+                  "68a5ab09c44fa287ba0a97b5"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        }
+      ],
+      "Weight": 0.065,
+      "Ergonomics": -1,
+      "Recoil": 0
+    },
+    "locales": {
+      "en": {
+        "name": "Steyr TMP/SPP top Picatinny rail mount",
+        "shortName": "TMP rail",
+        "description": "Machined aluminum MIL-STD-1913 Picatinny optic rail locking into the two top recesses of the smooth Steyr TMP/SPP upper receiver."
+      },
+      "es": {
+        "name": "Montura superior Picatinny Steyr TMP/SPP",
+        "shortName": "Riel TMP",
+        "description": "Riel Picatinny MIL-STD-1913 de aluminio mecanizado que encaja en los dos rebajes superiores del cajón liso de las Steyr TMP y SPP."
+      },
+      "es-mx": {
+        "name": "Montura superior Picatinny Steyr TMP/SPP",
+        "shortName": "Riel TMP",
+        "description": "Riel Picatinny MIL-STD-1913 de aluminio mecanizado que encaja en los dos rebajes superiores del cajón liso de las Steyr TMP y SPP."
+      },
+      "ru": {
+        "name": "Верхняя планка Пикатинни Steyr TMP/SPP",
+        "shortName": "Планка TMP",
+        "description": "Фрезерованная алюминиевая планка Пикатинни MIL-STD-1913 для установки оптики на гладкий ресивер Steyr TMP/SPP."
+      }
+    },
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 14
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 16
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 12
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 8
+      }
+    ],
+    "fleaPriceRoubles": 4500,
+    "handbookPriceRoubles": 3600,
+    "addtoTraders": false
+  },
+  "6e193e7c8c5009c98d753267": {
+    "itemTplToClone": "5926d3c686f77410de68ebc8",
+    "parentId": "55818a594bdc2db9688b456a",
+    "handbookParentId": "5b5f757486f774093e6cb507",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "steyrtmp/stock_tmp_steyr_detachable.bundle",
+        "rcid": ""
+      },
+      "ConflictingItems": [],
+      "Slots": [],
+      "Weight": 0.3,
+      "Recoil": -18,
+      "Ergonomics": 2,
+      "ExtraSizeRight": 1,
+      "Foldable": false
+    },
+    "locales": {
+      "en": {
+        "name": "Steyr TMP/SPP detachable fixed polymer stock",
+        "shortName": "TMP stock",
+        "description": "Original quick-detach fixed polymer shoulder stock designed by Steyr Mannlicher for the TMP and SPP, with double rubber buttpad."
+      },
+      "es": {
+        "name": "Culata fija desmontable Steyr TMP/SPP",
+        "shortName": "Culata TMP",
+        "description": "Culata fija desmontable original de polímero diseñada por Steyr Mannlicher para las TMP y SPP, con cantonera doble de goma."
+      },
+      "es-mx": {
+        "name": "Culata fija desmontable Steyr TMP/SPP",
+        "shortName": "Culata TMP",
+        "description": "Culata fija desmontable original de polímero diseñada por Steyr Mannlicher para las TMP y SPP, con cantonera doble de goma."
+      },
+      "ru": {
+        "name": "Съёмный фиксированный приклад Steyr TMP/SPP",
+        "shortName": "Приклад TMP",
+        "description": "Оригинальный быстросъёмный полимерный приклад Steyr Mannlicher для TMP и SPP с двойным резиновым затыльником."
+      }
+    },
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 12
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 14
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 10
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 8
+      }
+    ],
+    "fleaPriceRoubles": 6200,
+    "handbookPriceRoubles": 4960,
+    "addtoTraders": false
+  },
+  "6ea60de075d982ec44fc6d8e": {
+    "itemTplToClone": "5de8e8dafd6b4e6e2276dc32",
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "steyrtmp/mag_tmp_steyr_std_9x19_15.bundle",
+        "rcid": ""
+      },
+      "ConflictingItems": [],
+      "Slots": [],
+      "Weight": 0.06,
+      "Ergonomics": 4,
+      "CheckTimeModifier": 0,
+      "LoadUnloadModifier": 0,
+      "Height": 1,
+      "ExtraSizeDown": 0,
+      "VisibleAmmoRangesString": "1-3"
+    },
+    "locales": {
+      "en": {
+        "name": "Steyr TMP/SPP 9x19 15-round magazine",
+        "shortName": "TMP 15",
+        "description": "Original opaque black polymer 15-round 9x19mm magazine manufactured by Steyr Mannlicher for the TMP and SPP. Also fits B&T MP9/MP9-N."
+      },
+      "es": {
+        "name": "Cargador Steyr TMP/SPP 9x19 de 15 balas",
+        "shortName": "TMP 15",
+        "description": "Cargador original de polímero negro opaco de 15 cartuchos 9x19 mm fabricado por Steyr Mannlicher para TMP y SPP. Compatible con B&T MP9/MP9-N."
+      },
+      "es-mx": {
+        "name": "Cargador Steyr TMP/SPP 9x19 de 15 balas",
+        "shortName": "TMP 15",
+        "description": "Cargador original de polímero negro opaco de 15 cartuchos 9x19 mm fabricado por Steyr Mannlicher para TMP y SPP. Compatible con B&T MP9/MP9-N."
+      },
+      "ru": {
+        "name": "Магазин Steyr TMP/SPP 9x19 на 15 патронов",
+        "shortName": "TMP 15",
+        "description": "Штатный чёрный полимерный магазин Steyr Mannlicher на 15 патронов 9x19 для TMP и SPP. Совместим с B&T MP9/MP9-N."
+      }
+    },
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_magazine"
+    ],
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 18
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 22
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 16
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 12
+      }
+    ],
+    "fleaPriceRoubles": 1900,
+    "handbookPriceRoubles": 1520,
+    "addtoTraders": false
+  },
+  "6ec83df31a0f687afad848c6": {
+    "itemTplToClone": "5de8eac42a78646d96665d91",
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "steyrtmp/mag_tmp_steyr_std_9x19_30.bundle",
+        "rcid": ""
+      },
+      "ConflictingItems": [],
+      "Slots": [],
+      "Weight": 0.08,
+      "Ergonomics": -1,
+      "CheckTimeModifier": 0,
+      "LoadUnloadModifier": 0,
+      "Height": 2,
+      "ExtraSizeDown": 1,
+      "VisibleAmmoRangesString": "1-3"
+    },
+    "locales": {
+      "en": {
+        "name": "Steyr TMP/SPP 9x19 30-round magazine",
+        "shortName": "TMP 30",
+        "description": "Original opaque black polymer 30-round 9x19mm magazine manufactured by Steyr Mannlicher for the TMP and SPP. Also fits B&T MP9/MP9-N."
+      },
+      "es": {
+        "name": "Cargador Steyr TMP/SPP 9x19 de 30 balas",
+        "shortName": "TMP 30",
+        "description": "Cargador original de polímero negro opaco de 30 cartuchos 9x19 mm fabricado por Steyr Mannlicher para TMP y SPP. Compatible con B&T MP9/MP9-N."
+      },
+      "es-mx": {
+        "name": "Cargador Steyr TMP/SPP 9x19 de 30 balas",
+        "shortName": "TMP 30",
+        "description": "Cargador original de polímero negro opaco de 30 cartuchos 9x19 mm fabricado por Steyr Mannlicher para TMP y SPP. Compatible con B&T MP9/MP9-N."
+      },
+      "ru": {
+        "name": "Магазин Steyr TMP/SPP 9x19 на 30 патронов",
+        "shortName": "TMP 30",
+        "description": "Штатный чёрный полимерный магазин Steyr Mannlicher на 30 патронов 9x19 для TMP и SPP. Совместим с B&T MP9/MP9-N."
+      }
+    },
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_magazine"
+    ],
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 16
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 20
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 14
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 10
+      }
+    ],
+    "fleaPriceRoubles": 3200,
+    "handbookPriceRoubles": 2560,
+    "addtoTraders": false
+  },
+  "6e95a80f0cd2b01b6a5eff0c": {
+    "itemTplToClone": "5e00903ae9dc277128008b87",
+    "parentId": "5447b5cf4bdc2d65278b4567",
+    "handbookParentId": "5b5f792486f77447ed5636b3",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "steyrtmp/weapon_spp_steyr_9x19_container.bundle",
+        "rcid": ""
+      },
+      "defMagType": "6ea60de075d982ec44fc6d8e",
+      "weapClass": "pistol",
+      "weapUseType": "secondary",
+      "Foldable": false,
+      "FoldedSlot": "",
+      "Weight": 0.93,
+      "Width": 2,
+      "Height": 1,
+      "bFirerate": 450,
+      "SingleFireRate": 450,
+      "weapFireType": [
+        "single"
+      ],
+      "RecoilForceUp": 56,
+      "RecoilForceBack": 262,
+      "RecoilCamera": 0.03,
+      "RecoilAngle": 95,
+      "Ergonomics": 79,
+      "CenterOfImpact": 0.21,
+      "Velocity": 13,
+      "SightingRange": 100,
+      "bEffDist": 100,
+      "DurabilityBurnRatio": 1.05,
+      "HeatFactorGun": 1.05,
+      "CoolFactorGun": 3.2,
+      "OperatingResource": 4500,
+      "Chambers": [
+        {
+          "_name": "patron_in_weapon",
+          "_id": "6eb4a3297773d8b568483528",
+          "_parent": "6e95a80f0cd2b01b6a5eff0c",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5efb0da7a29a85116f6ea05f",
+                  "5c3df7d588a4501f290594e5",
+                  "58864a4f2459770fcc257101",
+                  "56d59d3ad2720bdb418b4577",
+                  "5c925fa22e221601da359b7b",
+                  "5a3c16fe86f77452b62de32a",
+                  "5efb0e16aeb21837e749c7ff",
+                  "5c0d56a986f774449d5de529",
+                  "64b7bbb74b75259c590fa897"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d4af244bdc2d962f8b4571"
+        }
+      ],
+      "Slots": [
+        {
+          "_name": "mod_reciever",
+          "_id": "6e7c1a8116612f4cfcb23c20",
+          "_parent": "6e95a80f0cd2b01b6a5eff0c",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6e8c6cd0f4409bfd99a2f8de",
+                  "6efa7eee84ba2371cb3992b2"
+                ]
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_charge",
+          "_id": "6ec5f7f9c1b1546c198eacab",
+          "_parent": "6e95a80f0cd2b01b6a5eff0c",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5de922d4b11454561e39239f"
+                ]
+              }
+            ]
+          },
+          "_required": true,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_muzzle",
+          "_id": "6e555f05745f9f75b33118ea",
+          "_parent": "6e95a80f0cd2b01b6a5eff0c",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6e974bf078a6cd83d3ab67cc",
+                  "6e9d6e43022352c25ef7e08a"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_stock",
+          "_id": "6e7b3966983b5b8979e4b069",
+          "_parent": "6e95a80f0cd2b01b6a5eff0c",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6e193e7c8c5009c98d753267"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_magazine",
+          "_id": "6eea849b85a8385cd204302e",
+          "_parent": "6e95a80f0cd2b01b6a5eff0c",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6ea60de075d982ec44fc6d8e",
+                  "6ec83df31a0f687afad848c6",
+                  "5de8e8dafd6b4e6e2276dc32",
+                  "5de8ea8ffd6b4e6e2276dc35",
+                  "5de8eaadbbaf010b10528a6d",
+                  "5de8eac42a78646d96665d91"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "Steyr SPP 9x19 pistol",
+        "shortName": "Steyr SPP",
+        "description": "Civilian semi-automatic Special Purpose Pistol variant of the Steyr TMP in 9x19mm, featuring a smooth forend without front grip and an extended barrel shroud."
+      },
+      "es": {
+        "name": "Pistola Steyr SPP 9x19",
+        "shortName": "Steyr SPP",
+        "description": "Variante civil semiautomática (Special Purpose Pistol) de la Steyr TMP en 9x19 mm, con guardamano delantero liso sin grip frontal y camisa larga de cañón."
+      },
+      "es-mx": {
+        "name": "Pistola Steyr SPP 9x19",
+        "shortName": "Steyr SPP",
+        "description": "Variante civil semiautomática (Special Purpose Pistol) de la Steyr TMP en 9x19 mm, con guardamano delantero liso sin grip frontal y camisa larga de cañón."
+      },
+      "ru": {
+        "name": "Пистолет Steyr SPP 9x19",
+        "shortName": "Steyr SPP",
+        "description": "Гражданский самозарядный пистолет Special Purpose Pistol на базе Steyr TMP под патрон 9x19 с гладким цевьём без передней рукоятки и удлинённым кожухом ствола."
+      }
+    },
+    "addtoInventorySlots": [
+      "Holster"
+    ],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "fleaPriceRoubles": 24000,
+    "handbookPriceRoubles": 11500,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 15
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X5",
+        "probability": 18
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 12
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 8
+      },
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 12
+      },
+      {
+        "containerName": "LOOTCONTAINER_BURIED_BARREL_CACHE",
+        "probability": 10
+      }
+    ],
+    "masteries": true,
+    "masterySections": [
+      {
+        "Name": "MP9",
+        "Templates": [
+          "6e95a80f0cd2b01b6a5eff0c"
+        ],
+        "Level2": 150,
+        "Level3": 175
+      }
+    ],
+    "addWeaponPreset": true,
+    "weaponPresets": [
+      {
+        "_id": "6e4d26f2093422188f55c3c0",
+        "_type": "Preset",
+        "_changeWeaponName": false,
+        "_name": "Steyr SPP",
+        "_parent": "6ee3ffc0b7232b7f494e4cbe",
+        "_encyclopedia": "6e95a80f0cd2b01b6a5eff0c",
+        "_items": [
+          {
+            "_id": "6ee3ffc0b7232b7f494e4cbe",
+            "_tpl": "6e95a80f0cd2b01b6a5eff0c",
+            "upd": {
+              "Repairable": {
+                "Durability": 100,
+                "MaxDurability": 100
+              },
+              "FireMode": {
+                "FireMode": "single"
+              }
+            }
+          },
+          {
+            "_id": "6eb6b432ed8618be47c58a56",
+            "_tpl": "6e8c6cd0f4409bfd99a2f8de",
+            "parentId": "6ee3ffc0b7232b7f494e4cbe",
+            "slotId": "mod_reciever"
+          },
+          {
+            "_id": "6e8c792055668c96701cfc8a",
+            "_tpl": "6eef48aa92935b822f5b92b3",
+            "parentId": "6eb6b432ed8618be47c58a56",
+            "slotId": "mod_sight_rear"
+          },
+          {
+            "_id": "6e16b7f4f350ca094cfc03d6",
+            "_tpl": "5de922d4b11454561e39239f",
+            "parentId": "6ee3ffc0b7232b7f494e4cbe",
+            "slotId": "mod_charge"
+          },
+          {
+            "_id": "6e187eb948103c8fefea674e",
+            "_tpl": "6e974bf078a6cd83d3ab67cc",
+            "parentId": "6ee3ffc0b7232b7f494e4cbe",
+            "slotId": "mod_muzzle"
+          },
+          {
+            "_id": "6ee204f4dc6653a9d495c5e9",
+            "_tpl": "6ea60de075d982ec44fc6d8e",
+            "parentId": "6ee3ffc0b7232b7f494e4cbe",
+            "slotId": "mod_magazine"
+          }
+        ]
+      }
+    ]
+  },
+  "6e8c6cd0f4409bfd99a2f8de": {
+    "itemTplToClone": "5de8e67c4a9f347bc92edbd7",
+    "parentId": "55818a304bdc2db5418b457d",
+    "handbookParentId": "5b5f764186f77447ec5d7714",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "steyrtmp/reciever_spp_steyr_upper_std.bundle",
+        "rcid": ""
+      },
+      "ConflictingItems": [],
+      "Slots": [
+        {
+          "_name": "mod_sight_rear",
+          "_id": "6e16bf2f884ea42f669fea5c",
+          "_parent": "6e8c6cd0f4409bfd99a2f8de",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6eef48aa92935b822f5b92b3"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_mount",
+          "_id": "6ec53287db2e42f243fdb7d8",
+          "_parent": "6e8c6cd0f4409bfd99a2f8de",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6ef8b1ca3e1360d9d2202411"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        }
+      ],
+      "Weight": 0.24,
+      "Ergonomics": 4,
+      "Recoil": 0
+    },
+    "locales": {
+      "en": {
+        "name": "Steyr SPP upper receiver",
+        "shortName": "SPP upper",
+        "description": "Smooth polymer upper receiver for the Steyr SPP 9x19 pistol without integrated Picatinny rail."
+      },
+      "es": {
+        "name": "Cajón superior Steyr SPP",
+        "shortName": "Cajón SPP",
+        "description": "Cajón superior liso de polímero para la pistola Steyr SPP 9x19 sin riel Picatinny integrado."
+      },
+      "es-mx": {
+        "name": "Cajón superior Steyr SPP",
+        "shortName": "Cajón SPP",
+        "description": "Cajón superior liso de polímero para la pistola Steyr SPP 9x19 sin riel Picatinny integrado."
+      },
+      "ru": {
+        "name": "Верхний ресивер Steyr SPP",
+        "shortName": "Ресивер SPP",
+        "description": "Гладкий полимерный верхний ресивер пистолета Steyr SPP 9x19 без планки Пикатинни."
+      }
+    },
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoStaticLootContainers": false,
+    "staticLootContainers": [],
+    "fleaPriceRoubles": 4800,
+    "handbookPriceRoubles": 3840,
+    "addtoTraders": false
+  }
+}
