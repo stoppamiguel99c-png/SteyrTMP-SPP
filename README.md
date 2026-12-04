@@ -81,7 +81,7 @@ Adds the iconic Austrian **Steyr Mannlicher TMP** (Tactical Machine Pistol) and 
 ## Installation
 1. Ensure both **Escape from Tarkov** and **SPT.Server.exe** are closed.
 2. Download the latest `MigueR33-SteyrTMP_SPP-x.x.x.7z` from the **Releases** section.
-3. Extract the `.7z` archive directly into your **SPT / Escape from Tarkov root directory** (so the mod sits at `<GameRoot>/SPT/user/mods/SteyrTMP/`, or copy `SteyrTMP/` into `<SPT>/user/mods/` if your server folder has a custom name).
+3. Extract the `.7z` archive directly into your **SPT / Escape from Tarkov root directory** (so the mod sits at `<GameRoot>/SPT_Runtime/user/mods/SteyrTMP/`, or copy `SteyrTMP/` into `<SPT_Runtime>/user/mods/` if your server folder has a custom name).
 4. Launch `SPT.Server.exe` and verify `Steyr TMP & SPP version 1.0.1` (`com.miguer33.tmpspp1`) loads cleanly.
 
 ## Uninstallation
