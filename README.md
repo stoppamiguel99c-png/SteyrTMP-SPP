@@ -3,7 +3,7 @@
 # Steyr TMP & SPP 9x19 for SPT 4.1
 
 **Author:** MigueR33  
-**Version:** 1.0.0  
+**Version:** 1.0.1  
 **SPT Version:** `~4.1.0`  
 **Dependency:** [WTT-ServerCommonLib](https://forge.sp-tarkov.com/) `~3.0.0`
 
@@ -82,7 +82,7 @@ Adds the iconic Austrian **Steyr Mannlicher TMP** (Tactical Machine Pistol) and 
 1. Ensure both **Escape from Tarkov** and **SPT.Server.exe** are closed.
 2. Download the latest `MigueR33-SteyrTMP_SPP-x.x.x.7z` from the **Releases** section.
 3. Extract the `.7z` archive directly into your **SPT / Escape from Tarkov root directory** (so the mod sits at `<GameRoot>/SPT/user/mods/SteyrTMP/`, or copy `SteyrTMP/` into `<SPT>/user/mods/` if your server folder has a custom name).
-4. Launch `SPT.Server.exe` and verify `Steyr TMP & SPP version 1.0.0` (`com.miguer33.tmpspp1`) loads cleanly.
+4. Launch `SPT.Server.exe` and verify `Steyr TMP & SPP version 1.0.1` (`com.miguer33.tmpspp1`) loads cleanly.
 
 ## Uninstallation
 1. Sell or remove any Steyr TMP / SPP weapons and parts from your player stash and equipment slots.
@@ -96,6 +96,17 @@ Adds the iconic Austrian **Steyr Mannlicher TMP** (Tactical Machine Pistol) and 
 - `mod/db/CustomAssortSchemes/peacekeeper_assort.json` — Peacekeeper trader offers and barter schemes.
 - `mod/bundles.json` — Unity AssetBundle manifest.
 - `docs/images/` — Showcase renders and gallery images.
+
+---
+
+## Changelog
+### v1.0.1
+- Fixed inverted rear receiver cap normals on both **Steyr TMP** and **Steyr SPP** (the back plate under the rear sight and upper receiver is now fully solid in-game).
+- Sealed small mesh gaps on the shared smooth upper receiver (under the front of the rear sight housing, behind the front sight shroud, and along the top rib/ejection port seam).
+- Fixed a UV overlap artifact on the Steyr TMP foregrip neck connection.
+
+### v1.0.0
+- Initial release for SPT 4.1.
 
 ---
 
